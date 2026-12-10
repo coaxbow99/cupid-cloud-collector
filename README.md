@@ -1,6 +1,6 @@
 # Cloud Collector
 
-[![Cloud Collector](https://cupid.hackclub.com/api/games/37gm4qrmss/thumbnail.png?v=ce362ebd1b26)](https://cupid.hackclub.com/play/37gm4qrmss)
+[![Cloud Collector](https://cupid.hackclub.com/api/games/37gm4qrmss/thumbnail.png?v=109c8f8d8b2b)](https://cupid.hackclub.com/play/37gm4qrmss)
 
 You play as a tiny fluffy cloud named Puff who floats around a magical sky collecting lost golden stars.
 
