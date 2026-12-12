@@ -25,13 +25,22 @@ function love.update(dt)
   local speed = 400
   if love.keyboard.isDown("left") then x = x - speed * dt end
   if love.keyboard.isDown("right") then x = x + speed * dt end
-  if love.mouse.isDown(1) then
-    if love.mouse.getX() < love.graphics.getWidth() / 2 then
-      x = x - speed * dt
-    else
-      x = x + speed * dt
+      local touches = love.touch.getTouches()
+    if #touches > 0 then
+        local tx = love.touch.getPosition(touches[1])
+        if tx < love.graphics.getWidth() / 2 then
+            x = x - speed * dt
+        else
+            x = x + speed * dt
+        end
+    elseif love.mouse.isDown(1) then
+        if love.mouse.getX() < love.graphics.getWidth() / 2 then
+            x = x - speed * dt
+        else
+            x = x + speed * dt
+        end
     end
-  end
+
    local puffWidth = puff:getWidth() * scale
   x = math.max(0, math.min(love.graphics.getWidth() - puffWidth, x))
     spawnTimer = spawnTimer + dt
